@@ -1,6 +1,8 @@
 ## Original Preview
-<img width="803" alt="Screenshot 2025-05-06 at 11 28 13" src="https://github.com/user-attachments/assets/aaad7468-3fa3-4c68-93c1-21b2cf09ff8e" />
+<p align="center"><img width="1052" alt="Screenshot 2025-05-07 at 16 35 11" src="https://github.com/user-attachments/assets/09623bc9-4045-48b5-8f83-ffdeacc87d4c" />
 
+  
+</p>
 ## Video
 https://github.com/user-attachments/assets/67105f33-4f13-438e-91b3-f029b9e80066
 
